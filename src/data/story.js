@@ -7,22 +7,22 @@ import img5 from "../assets/images/img5.jpg";
 export const story = [
   {
     image: img1,
-    text: "Hiiii pragguuu babyyyyy I want to say somethinggggg toooo youuuuuuu goluuuuun molyuuu rasgulliiiiii ...",
+    text: "Hiiii  Shana ,I want to say somethinggggg toooo youuuuuuu goluuuuun moluuu rasgulliiiiii...",
   },
   {
     image: img2,
-    text: "Ye yaad hai tujewww ✨ meri bachiiii ✨...Our first picture together ( ai hai but still hai ) ",
+    text: " Itne pyaare chehrre pe ye gussa acha lgta hai tumhi btaooo ???  ",
   },
   {
     image: img3,
-    text: "tum bilkul eise hi golu molu si bachiii hooooo  ✨🙇🏻",
+    text: " dekh abh gaal kaaat lunga itna gussa ki to ...kya mtlb tamatar ka sabji banaega hihhihihi",
   },
   {
     image: img4,
-    text: "abh tere pairo me hi katenge jo zindagiuii bakiiiiiiii",
+    text: " maaan jaa biliiiiii.........",
   },
   {
     image: img5,
-    text: "Yeah, sometimes I do things that make you angry, and I am sorry for that. But just like this image, I choose US. So maaf kar de meriiii rasmalai ❤️",
+    text: "  GUSSA THUK DE....ABH DEKH BILLIYAAN JYADA DER GUSSA NHI RHTI ❤️",
   },
 ];
