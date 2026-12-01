@@ -1,9 +1,9 @@
 
-import img1 from "../assets/images/BILLI 1 JPEG";
-import img2 from "../assets/images/BILLI 2 JPEG";
-import img3 from "../assets/images/BILLI 3 JPEG";
-import img4 from "../assets/images/BILLI 4 JPEG";
-import img5 from "../assets/images/BILLI 5 JPEG";
+import img1 from "../assets/images/BILLI 1 JPEG.jpeg";
+import img2 from "../assets/images/BILLI 2 JPEG.jpeg";
+import img3 from "../assets/images/BILLI 3 JPEG.jpeg";
+import img4 from "../assets/images/BILLI 4 JPEG.jpeg";
+import img5 from "../assets/images/BILLI 5 JPEG.jpeg";
 
 export const story = [
   {
